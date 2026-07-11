@@ -157,14 +157,19 @@ footer{
      main{
         height:auto;
         width:100%;
-        margin-left:15px;
+        /* margin-left:25px; */
     }
           header{
                height:auto;
                display:flex;
                flex-wrap:wrap;
-                margin-left:auto;
+                margin-left:8px;;
                 width: 100%;
+                padding:10px ;
+                justify-content:space-between;
+                align-items:center;
+                box-sizing: border-box;
+               
           }
           header img{
                margin-top: 3px;
@@ -193,20 +198,24 @@ footer{
        }
      .banner #main{
      height:100px;
-     width:320px;
+     width:85%;
      }
      .banner img{
      height:100px;
      width:320px;
+     
      }
      .scroll-img{
-          width:310px
+          width:85%
      }
      .items{
           height:auto;
-          width:100%;
+          width:88%;
+       
      }
-     
+     .item{
+          margin-left: 0px;
+     }
      footer{
         font-size:14px;
         padding:15px;
